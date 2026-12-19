@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-title" content="イタリア地図" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="icon" href="%BASE_URL%icon-192.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <title>イタリア旅行マップ</title>
+  </head>
+  <body>
+    <div id="map"></div>
+
+    <header class="top">
+      <div class="searchbar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5z" /></svg>
+        <h1>イタリア旅行マップ</h1>
+        <span class="trip">12/26〜1/9</span>
+      </div>
+      <nav id="chips" class="chips" aria-label="都市"></nav>
+      <div id="tags" class="chips tags" role="group" aria-label="行きたい・種類で絞り込み"></div>
+    </header>
+
+    <div class="fabs">
+      <button type="button" id="locate" class="fab" aria-label="現在地">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm9 3h-2.100A7 7 0 0 0 13 5.100V3h-2v2.100A7 7 0 0 0 5.100 11H3v2h2.100a7 7 0 0 0 5.900 5.900V21h2v-2.100a7 7 0 0 0 5.900-5.900H21zm-9 6a5 5 0 1 1 0-10 5 5 0 0 1 0 10z" /></svg>
+        <span>現在地</span>
+      </button>
+      <button type="button" id="overview" class="fab" aria-label="全体表示">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z" /></svg>
+        <span>全体表示</span>
+      </button>
+    </div>
+
+    <section id="schedule" class="schedule" aria-label="日程" hidden>
+      <button type="button" id="resize" class="handle" aria-label="日程の表示の高さを切り替える"></button>
+      <p id="schedule-note" class="schedule-note"></p>
+      <ol id="days"></ol>
+    </section>
+
+    <section id="wantlist" class="wantlist" aria-label="行きたい場所の一覧" hidden>
+      <h2 id="want-title"></h2>
+      <div id="want-people" class="pchips" role="group" aria-label="誰が行きたいかで絞り込み"></div>
+      <div id="want-body"></div>
+      <label id="me-row" class="me-row" hidden>この端末の持ち主：<select id="me-select"></select></label>
+    </section>
+
+    <nav class="tabs" aria-label="表示の切り替え">
+      <button type="button" id="tab-map" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3 15 5.1 9 3 3.5 4.9v16.1L9 18.9l6 2.1 5.500-1.900zM15 19l-6-2.100V5l6 2.100z" /></svg>
+        地図
+      </button>
+      <button type="button" id="tab-want">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 21.350-1.450-1.320C5.400 15.360 2 12.280 2 8.500 2 5.420 4.420 3 7.500 3c1.740 0 3.410.81 4.500 2.090C13.090 3.810 14.760 3 16.500 3 19.580 3 22 5.420 22 8.500c0 3.780-3.400 6.860-8.550 11.540z" /></svg>
+        <span id="want-tab-label">行きたい</span>
+      </button>
+      <button type="button" id="tab-schedule">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14zM7 11h5v5H7z" /></svg>
+        日程
+      </button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <section id="sheet" class="sheet" aria-label="スポット情報" hidden>
+      <div class="drag" id="grab">
+        <button type="button" id="handle" class="handle" aria-label="一覧を開く・閉じる"></button>
+      </div>
+      <button type="button" id="close" class="close" aria-label="閉じる">×</button>
+
+      <div id="detail" class="detail">
+        <div class="drag">
+          <h2 id="name"></h2>
+          <p id="meta" class="meta"></p>
+        </div>
+        <div id="fields" class="fields"></div>
+        <div class="actions">
+          <button type="button" id="want" class="btn" aria-pressed="false">行きたい</button>
+          <a id="route" class="btn primary" target="_blank" rel="noopener">経路（Googleマップ）</a>
+          <a id="open" class="btn" target="_blank" rel="noopener">Googleマップで開く</a>
+        </div>
+      </div>
+
+      <div id="listview" class="listview">
+        <div class="drag listhead">
+          <h2 id="cityname"></h2>
+          <p id="citydates" class="meta"></p>
+        </div>
+        <ul id="list"></ul>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
