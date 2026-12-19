@@ -66,7 +66,13 @@ function setWant(s, value) {
 const tags = data.tags ?? [];
 const tagColor = new Map(tags.map((t) => [t.id, t.color]));
 const WANT_COLOR = '#1a73e8'; // 「行きたい」は種類の色より優先して青
-const colorOf = (s) => (isWant(s) ? WANT_COLOR : (tagColor.get(s.tag) ?? '#ea4335'));
+const tagColorOf = (s) => tagColor.get(s.tag) ?? '#ea4335';
+const colorOf = (s) => (isWant(s) ? WANT_COLOR : tagColorOf(s));
+// 行きたい場所の目印：青いピンの中の丸を、種類の色にする（一覧では丸の外に青い輪）
+const styleDot = (dot, s) => {
+  dot.style.background = tagColorOf(s);
+  if (isWant(s)) dot.style.boxShadow = `0 0 0 2px #fff, 0 0 0 4px ${WANT_COLOR}`;
+};
 const activeTags = new Set(); // 空ならすべて表示
 let onlyWant = false; // 「行きたい」だけ表示
 const isShown = (s) => (!onlyWant || isWant(s)) && (activeTags.size === 0 || activeTags.has(s.tag));
@@ -126,9 +132,10 @@ const marksOf = (s) =>
   [s.jojo && ['jojo', '★', 'ジョジョ聖地'], s.match && ['match', '⚽', '試合会場']].filter(Boolean);
 
 function pinIcon(s) {
-  const cls = ['pin', s === selected && 'selected'].filter(Boolean).join(' ');
+  const cls = ['pin', isWant(s) && 'wanted', s === selected && 'selected'].filter(Boolean).join(' ');
   const body = el('div', 'pin-body');
   body.style.setProperty('--pin', colorOf(s));
+  body.style.setProperty('--tag', tagColorOf(s));
   body.innerHTML = PIN_SVG;
   marksOf(s).forEach(([kind, symbol, title]) => {
     const mark = el('span', `mark ${kind}`, symbol);
@@ -352,7 +359,7 @@ function renderList() {
       const marks = marksOf(s).map(([, symbol]) => symbol).join('');
       text.append(el('strong', null, marks ? `${s.name} ${marks}` : s.name), el('small', null, descOf(s)));
       const dot = el('span', 'dot');
-      dot.style.background = colorOf(s);
+      styleDot(dot, s);
       button.append(dot, text);
       button.addEventListener('click', () => select(s, { zoom: true }));
       const li = el('li');
@@ -548,7 +555,7 @@ function renderWantList() {
       const button = el('button', 'item');
       button.type = 'button';
       const dot = el('span', 'dot');
-      dot.style.background = colorOf(s);
+      styleDot(dot, s);
       const text = el('span', 'text');
       const marks = marksOf(s).map(([, symbol]) => symbol).join('');
       text.append(el('strong', null, marks ? `${s.name} ${marks}` : s.name));
