@@ -1,5 +1,5 @@
 {
- "note": "列車はすべて未予約の候補。時刻は通常ダイヤの例で、当日のダイヤ（特に1/1と1/6の祝日）は予約画面で必ず確認する。status: candidate=候補 / booked=予約済み。",
+ "note": "12/29・1/1・1/4の列車は予約済み。「候補」の時刻は通常ダイヤの例で、当日のダイヤ（特に1/6の祝日）は予約画面で必ず確認する。status: candidate=候補 / booked=予約済み。",
  "days": [
   {
    "date": "2026-12-26",
@@ -38,24 +38,14 @@
    "plan": "ナポリからローマへ",
    "legs": [
     {
-     "status": "candidate",
+     "status": "booked",
      "mode": "train",
      "from": "ナポリ中央",
-     "dep": "13:55",
+     "dep": "12:30",
      "to": "ローマ・テルミニ",
-     "arr": "15:05",
-     "train": "Frecciarossa",
-     "note": "例。ナポリ発は5:09〜20:30、1時間10分前後。本数がとても多い"
-    },
-    {
-     "status": "candidate",
-     "mode": "train",
-     "from": "ナポリ中央",
-     "dep": "13:35",
-     "to": "ローマ・テルミニ",
-     "arr": "14:46",
-     "train": "Italo",
-     "note": "例"
+     "arr": "13:38",
+     "train": "Frecciarossa 9638",
+     "note": "1時間8分"
     }
    ]
   },
@@ -80,24 +70,14 @@
    "plan": "ローマからフィレンツェへ。元日で閉まる施設が多い",
    "legs": [
     {
-     "status": "candidate",
+     "status": "booked",
      "mode": "train",
      "from": "ローマ・テルミニ",
-     "dep": "08:25",
+     "dep": "12:06",
      "to": "フィレンツェS.M.N.",
-     "arr": "09:57",
-     "train": "Italo",
-     "note": "例。元日ダイヤ要確認。1時間30分〜40分"
-    },
-    {
-     "status": "candidate",
-     "mode": "train",
-     "from": "ローマ・テルミニ",
-     "dep": "08:35",
-     "to": "フィレンツェS.M.N.",
-     "arr": "10:11",
-     "train": "Frecciarossa",
-     "note": "例"
+     "arr": "13:46",
+     "train": "Frecciarossa 9532",
+     "note": "1時間40分"
     }
    ]
   },
@@ -122,14 +102,14 @@
    "plan": "フィレンツェからヴェネツィアへ",
    "legs": [
     {
-     "status": "candidate",
+     "status": "booked",
      "mode": "train",
      "from": "フィレンツェS.M.N.",
-     "dep": "07:20",
+     "dep": "10:20",
      "to": "ヴェネツィア・サンタルチア",
-     "arr": "09:34",
-     "train": "Frecciarossa",
-     "note": "例。直通は1日約24本（7:20〜21:20発）、約2時間15分"
+     "arr": "12:34",
+     "train": "Frecciarossa 9490",
+     "note": "2時間14分"
     }
    ]
   },

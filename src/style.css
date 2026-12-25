@@ -383,6 +383,10 @@ body[data-tab='schedule'] .chips, body[data-tab='schedule'] .fabs, body[data-tab
 .hotel-row input { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px; font-family: inherit; font-size: 16px; font-weight: 400; border: 1px solid #dadce0; border-radius: 8px; }
 .hotel-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; font-size: 13px; }
 .hotel-links .link { padding: 4px 0; }
+.hotel-import { padding: 12px 0 16px; border-top: 1px solid #e8eaed; font-size: 14px; font-weight: 700; }
+.hotel-import div { display: flex; gap: 8px; margin-top: 6px; }
+.hotel-import input { flex: 1; min-width: 0; padding: 10px; font-family: inherit; font-size: 16px; border: 1px solid #dadce0; border-radius: 8px; }
+.hotel-import .btn { flex: none; }
 /* 詳細や一覧を開いている間は、上の絞り込みと重なるので隠す */
 body:has(#sheet:not([hidden])) .fabs { display: none; }
 

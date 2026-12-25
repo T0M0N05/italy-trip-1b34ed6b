@@ -792,6 +792,47 @@ $('hotel-open').addEventListener('click', openHotels);
 $('hotels-close').addEventListener('click', () => $('hotels').close());
 drawHotels();
 
+// 登録リンク（…/#hotels=コード）。# より後ろはサーバーに送られないので、宿泊先を公開せずに渡せる
+// コードは { 都市の id: { name, lat, lon } } を base64url にしたもの
+function readHotelCode(text) {
+  const code = text.match(/hotels=([\w-]+)/)?.[1] ?? text.trim();
+  try {
+    const bytes = Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+    const list = JSON.parse(new TextDecoder().decode(bytes));
+    return stops
+      .filter((city) => typeof list?.[city.id]?.name === 'string' && list[city.id].name.trim())
+      .map((city) => {
+        const { name, lat, lon } = list[city.id];
+        return [city, { name: name.trim().slice(0, 200), ...(hasPos({ lat, lon }) ? { lat, lon } : { lat: null, lon: null }), exact: false }];
+      });
+  } catch {
+    return [];
+  }
+}
+function importHotels(text) {
+  const found = readHotelCode(text);
+  if (!found.length) {
+    alert('ホテルの登録リンクを読み取れませんでした');
+    return false;
+  }
+  const lines = found.map(([city, h]) => `${city.name}：${h.name}${hotels[city.id]?.name ? '（今の登録と置き換え）' : ''}`);
+  if (!confirm(`このスマホにホテルを登録しますか？\n\n${lines.join('\n')}`)) return false;
+  found.forEach(([city, h]) => saveHotel(city, h));
+  openHotels();
+  return true;
+}
+function importFromAddress() {
+  if (!location.hash.startsWith('#hotels=')) return;
+  const { hash } = location;
+  history.replaceState(null, '', location.pathname + location.search); // 読み込み直しで何度も聞かない
+  importHotels(hash);
+}
+$('hotel-import').addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (importHotels($('hotel-code').value)) $('hotel-code').value = '';
+});
+window.addEventListener('hashchange', importFromAddress);
+
 // ---- 現在地・全体表示 ----
 let toastTimer;
 function toast(message, ms = 3500) {
@@ -831,6 +872,7 @@ map.on('zoomend', syncLayers);
 map.on('moveend', syncChips);
 showOverview(false);
 syncLayers();
+setTimeout(importFromAddress); // 地図が出てから確認を出す
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`);

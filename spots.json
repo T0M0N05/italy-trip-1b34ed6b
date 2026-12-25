@@ -265,6 +265,44 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:Naples_spaccanapoli.JPG"
   },
   {
+   "id": "porzio",
+   "city": "napoli",
+   "name": "エッリコ・ポルツィオ（海沿い店）",
+   "q": "Pizzeria Errico Porzio Lungomare, Via Partenope 11, Napoli",
+   "lat": 40.83099,
+   "lon": 14.24443,
+   "tag": "ごはん",
+   "description": "卵城の近く、海沿いのピッツェリア（Pizzeria Errico Porzio Lungomare）",
+   "hours": "毎日 12:00〜16:00、19:00〜24:00頃。年末年始は要確認",
+   "reservation": "推奨（電話 +39 081 051 3666）",
+   "officialUrl": "https://pizzerierricoporzio.it/"
+  },
+  {
+   "id": "da-michele",
+   "city": "napoli",
+   "name": "ダ・ミケーレ",
+   "q": "L'Antica Pizzeria da Michele, Via Cesare Sersale 1, Napoli",
+   "lat": 40.84975,
+   "lon": 14.26335,
+   "tag": "ごはん",
+   "description": "1870年創業の老舗ピッツェリア（L'Antica Pizzeria da Michele）",
+   "hours": "月〜土 11:00〜22:00頃。日曜は休みとする情報が多い。年末年始は要確認",
+   "reservation": "不明（混むので早めに）",
+   "officialUrl": "https://www.damichele.net/"
+  },
+  {
+   "id": "masardona",
+   "city": "napoli",
+   "name": "ラ・マサルドーナ",
+   "q": "La Masardona, Via Giulio Cesare Capaccio 27, Napoli",
+   "lat": 40.84851,
+   "lon": 14.27348,
+   "tag": "ごはん",
+   "description": "揚げピザの有名店。ナポリ中央駅の近く（La Masardona）",
+   "hours": "月〜金 9:00〜15:30頃、土は夜も営業。日曜休み。年末年始は要確認",
+   "reservation": "不明"
+  },
+  {
    "id": "colosseo",
    "city": "roma",
    "name": "コロッセオ",
@@ -688,6 +726,47 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg"
   },
   {
+   "id": "antico-vinaio",
+   "city": "firenze",
+   "name": "アンティコ・ヴィナイオ",
+   "q": "All'Antico Vinaio, Via dei Neri 65, Firenze",
+   "lat": 43.76841,
+   "lon": 11.2574,
+   "tag": "ごはん",
+   "description": "行列で有名なスキアッチャータ（トスカーナのサンドイッチ）の店（All'Antico Vinaio）",
+   "hours": "毎日 10:00〜22:00。年末年始は要確認",
+   "reservation": "不明（並んで買う店）",
+   "officialUrl": "https://www.allanticovinaio.com/"
+  },
+  {
+   "id": "za-za",
+   "city": "firenze",
+   "name": "トラットリア・ザ・ザ",
+   "q": "Trattoria Zà Zà, Piazza del Mercato Centrale 26r, Firenze",
+   "lat": 43.77653,
+   "lon": 11.25451,
+   "tag": "ごはん",
+   "description": "中央市場の前にあるトスカーナ料理の食堂（Trattoria Zà Zà）",
+   "hours": "毎日 11:00〜23:00。年末年始は要確認",
+   "reservation": "推奨（公式サイトか電話 +39 055 215411）",
+   "reservationUrl": "https://www.trattoriazaza.it/prenota/",
+   "officialUrl": "https://www.trattoriazaza.it/"
+  },
+  {
+   "id": "dall-oste",
+   "city": "firenze",
+   "name": "トラットリア・ダッローステ",
+   "q": "Trattoria Dall'Oste, Borgo San Lorenzo 31, Firenze",
+   "lat": 43.7742,
+   "lon": 11.25477,
+   "tag": "ごはん",
+   "description": "ビステッカ（フィレンツェ風ステーキ）の店。ドゥオモの近く（Trattoria Dall'Oste）",
+   "hours": "毎日 12:00〜22:00頃。年末年始は要確認",
+   "reservation": "推奨（同じ系列の店が近くにもあるので、Borgo San Lorenzo 31 を選ぶ）",
+   "reservationUrl": "https://trattoriadalloste.com/prenota-contatti/",
+   "officialUrl": "https://trattoriadalloste.com/"
+  },
+  {
    "id": "pisa-torre",
    "city": "pisa",
    "name": "ピサの斜塔（日帰り）",
@@ -872,6 +951,44 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:Murano_sunset.JPG"
   },
   {
+   "id": "do-spade",
+   "city": "venezia",
+   "name": "カンティーナ・ド・スパーデ",
+   "q": "Cantina Do Spade, San Polo 859, Venezia",
+   "lat": 45.43916,
+   "lon": 12.33336,
+   "tag": "ごはん",
+   "description": "リアルト橋の近くにある、15世紀から続くという居酒屋。おつまみのチケッティが名物（Cantina Do Spade）",
+   "hours": "毎日 10:00〜15:00、18:00〜22:00。年末年始は要確認",
+   "reservation": "推奨（電話 +39 041 521 0583）",
+   "officialUrl": "https://cantinadospade.com/en/find-us/"
+  },
+  {
+   "id": "quebrado",
+   "city": "venezia",
+   "name": "バーカロ・クエブラード",
+   "q": "Bacaro Quebrado, Calle Larga dei Bari 1107A, Venezia",
+   "lat": 45.44043,
+   "lon": 12.32508,
+   "tag": "ごはん",
+   "description": "チケッティとワインの居酒屋（Bacaro Quebrado）",
+   "hours": "毎日 10:30〜23:00。年末年始は要確認",
+   "reservation": "不可（予約は受けていない）",
+   "officialUrl": "https://bacaroquebrado.it/en/"
+  },
+  {
+   "id": "do-mori",
+   "city": "venezia",
+   "name": "カンティーナ・ド・モーリ",
+   "q": "Cantina Do Mori, San Polo 429, Venezia",
+   "lat": 45.43896,
+   "lon": 12.33396,
+   "tag": "ごはん",
+   "description": "リアルト市場の近くにある老舗の立ち飲み居酒屋（Cantina Do Mori）",
+   "hours": "月〜金 8:00〜19:30頃。土曜は短縮か休み、日曜は休みとする情報が多い。年末年始は要確認",
+   "reservation": "不明"
+  },
+  {
    "id": "gewiss",
    "city": "bergamo",
    "name": "ゲウィス・スタジアム（アタランタ対コモ）",
@@ -978,6 +1095,45 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg",
    "reservationUrl": "https://tickets.sansirostadium.com/",
    "officialUrl": "https://sansirostadium.com/"
+  },
+  {
+   "id": "cesarino",
+   "city": "milano",
+   "name": "チェザリーノ",
+   "q": "Cesarino, Via Pattari 2, Milano",
+   "lat": 45.46441,
+   "lon": 9.1935,
+   "tag": "ごはん",
+   "description": "ドゥオモの裏にある手作りパニーノの店（Cesarino）",
+   "hours": "毎日 10:00〜24:00。年末年始は要確認",
+   "reservation": "不明",
+   "officialUrl": "https://www.cesarinomilano.it/en/via-pattari.html"
+  },
+  {
+   "id": "spontini",
+   "city": "milano",
+   "name": "スポンティーニ",
+   "q": "Spontini, Via Santa Radegonda 11, Milano",
+   "lat": 45.46569,
+   "lon": 9.19115,
+   "tag": "ごはん",
+   "description": "厚切りピザの有名店。ドゥオモのすぐ近く（Spontini）",
+   "hours": "毎日 11:00〜23:00。年末年始は要確認",
+   "reservation": "不明",
+   "officialUrl": "https://spontinimilano.com/pizzerie/MILANO-DUOMO/"
+  },
+  {
+   "id": "miscusi",
+   "city": "milano",
+   "name": "ミスクージ（ミラノ中央駅店）",
+   "q": "miscusi Milano Centrale, Piazza San Camillo de Lellis, Milano",
+   "lat": 45.48182,
+   "lon": 9.20327,
+   "tag": "ごはん",
+   "description": "ミラノ中央駅の近くの生パスタの店（miscusi）",
+   "hours": "毎日 11:30〜23:00頃。年末年始は要確認",
+   "reservation": "不要（公式サイトに予約不要と案内）",
+   "officialUrl": "https://miscusi.com/en/ristoranti/milano-stazione-centrale"
   }
  ],
  "tags": [
