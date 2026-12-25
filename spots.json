@@ -1,5 +1,5 @@
 {
- "note": "座標は概算。ジョジョ聖地の一部は場所未確認。tagは 観光/ごはん/駅・空港 の3種。jojo=ジョジョ聖地、match=試合会場（どちらもtagは観光）。",
+ "note": "座標は概算。ジョジョ聖地の一部は場所未確認。tagは 観光/ごはん/駅・空港 の3種。jojo=ジョジョ聖地、match=試合会場（tagは観光。サンタ・ルチア駅だけは 駅・空港）。",
  "people": [
   {
    "id": "tomo",
@@ -595,6 +595,19 @@
    "officialUrl": "https://www.giolitti.it/"
   },
   {
+   "id": "roma-termini",
+   "city": "roma",
+   "name": "ローマ・テルミニ駅",
+   "q": "Roma Termini",
+   "lat": 41.90058,
+   "lon": 12.50253,
+   "desc": "12/29 13:38にナポリから到着、1/1 12:06にフィレンツェへ出発する駅。",
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Roma_termini_01.jpg/500px-Roma_termini_01.jpg",
+   "photoCredit": "Hide1228 / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Roma_termini_01.jpg"
+  },
+  {
    "id": "uffizi",
    "city": "firenze",
    "name": "ウフィツィ美術館",
@@ -767,6 +780,19 @@
    "officialUrl": "https://trattoriadalloste.com/"
   },
   {
+   "id": "firenze-smn",
+   "city": "firenze",
+   "name": "フィレンツェS.M.N.駅",
+   "q": "Stazione di Firenze Santa Maria Novella",
+   "lat": 43.77757,
+   "lon": 11.24742,
+   "desc": "1/1 13:46にローマから到着、1/4 10:20にヴェネツィアへ出発する駅（サンタ・マリア・ノヴェッラ駅）。",
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Stazione_Santa_Maria_Novella.JPG/500px-Stazione_Santa_Maria_Novella.JPG",
+   "photoCredit": "Freepenguin / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Stazione_Santa_Maria_Novella.JPG"
+  },
+  {
    "id": "pisa-torre",
    "city": "pisa",
    "name": "ピサの斜塔（日帰り）",
@@ -780,6 +806,19 @@
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/500px-Italy_-_Pisa_-_Leaning_Tower.jpg",
    "photoCredit": "Arne Müseler / CC BY-SA 3.0 de",
    "photoPage": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
+  },
+  {
+   "id": "pisa-centrale",
+   "city": "pisa",
+   "name": "ピサ中央駅",
+   "q": "Pisa Centrale",
+   "lat": 43.70846,
+   "lon": 10.39834,
+   "desc": "フィレンツェから日帰りする場合に着く駅。",
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Stazione_Pisa_Centrale.jpg/500px-Stazione_Pisa_Centrale.jpg",
+   "photoCredit": "Deizenov / CC BY 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Stazione_Pisa_Centrale.jpg"
   },
   {
    "id": "san-marco",
@@ -856,7 +895,7 @@
    "q": "Stazione di Venezia Santa Lucia, Venezia",
    "lat": 45.44159,
    "lon": 12.32124,
-   "tag": "観光",
+   "tag": "駅・空港",
    "want": true,
    "jojo": true,
    "scene": "ジョジョ5部：ミスタとギアッチョ（ホワイト・アルバム）の戦いのシーン。ジョルノが駅前の運河に車で突っ込む",
@@ -1001,6 +1040,19 @@
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_outside_of_the_Gewiss_Stadium_in_2020.jpg/500px-The_outside_of_the_Gewiss_Stadium_in_2020.jpg",
    "photoCredit": "Vincenzo.togni / CC BY-SA 4.0",
    "photoPage": "https://commons.wikimedia.org/wiki/File:The_outside_of_the_Gewiss_Stadium_in_2020.jpg"
+  },
+  {
+   "id": "bergamo-stazione",
+   "city": "bergamo",
+   "name": "ベルガモ駅",
+   "q": "Stazione di Bergamo",
+   "lat": 45.69038,
+   "lon": 9.675,
+   "desc": "1/6の試合観戦で、ミラノ中央駅からの列車が着く駅。",
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Stazione_Bergamo_2015.jpg/500px-Stazione_Bergamo_2015.jpg",
+   "photoCredit": "37max / CC0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Stazione_Bergamo_2015.jpg"
   },
   {
    "id": "milano-centrale",

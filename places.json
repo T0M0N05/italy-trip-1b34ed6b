@@ -3,11 +3,11 @@
   "places": [
     {"names":["ナポリ空港"],"lat":40.884,"lon":14.2846},
     {"names":["ナポリ中央","ナポリ中央駅"],"lat":40.853,"lon":14.2731,"spot":"napoli-centrale"},
-    {"names":["ローマ・テルミニ"],"lat":41.9012,"lon":12.5017},
-    {"names":["フィレンツェS.M.N."],"lat":43.7776,"lon":11.2474},
-    {"names":["ヴェネツィア・サンタルチア"],"lat":45.4411,"lon":12.321},
+    {"names":["ローマ・テルミニ"],"lat":41.9012,"lon":12.5017,"spot":"roma-termini"},
+    {"names":["フィレンツェS.M.N."],"lat":43.7776,"lon":11.2474,"spot":"firenze-smn"},
+    {"names":["ヴェネツィア・サンタルチア"],"lat":45.4411,"lon":12.321,"spot":"santa-lucia"},
     {"names":["ミラノ中央"],"lat":45.4859,"lon":9.2043,"spot":"milano-centrale"},
-    {"names":["ベルガモ"],"lat":45.6904,"lon":9.675},
+    {"names":["ベルガモ"],"lat":45.6904,"lon":9.675,"spot":"bergamo-stazione"},
     {"names":["マルペンサ空港T1"],"lat":45.6272,"lon":8.7113,"spot":"malpensa"}
   ]
 }
