@@ -231,6 +231,24 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:Villa_Elisa_Napoli.jpg"
   },
   {
+   "id": "pompei",
+   "city": "napoli",
+   "name": "ポンペイ遺跡（マリーナ門）",
+   "q": "Porta Marina, Pompei Scavi",
+   "lat": 40.7485,
+   "lon": 14.48308,
+   "tag": "観光",
+   "description": "西暦79年のヴェスヴィオ山の噴火で埋もれた古代ローマの街",
+   "hours": "冬は 9:00〜17:00（最終入場15:30）。12/25と1/1は休み",
+   "reservation": "推奨（公式オンライン。記名式で、1日2万人まで）",
+   "reservationUrl": "https://pompeii.vivaticket.it/",
+   "officialUrl": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+   "notes": "2026年中の基本チケット（古代都市のみ）は20ユーロ。一度出ると再入場できない",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pompeii_Ruins_Forum_%28City_Business_Center%29_%26_Mt._Vesuvius_%2848440863097%29.jpg/500px-Pompeii_Ruins_Forum_%28City_Business_Center%29_%26_Mt._Vesuvius_%2848440863097%29.jpg",
+   "photoCredit": "Gary Todd / Public domain",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440863097).jpg"
+  },
+  {
    "id": "colosseo",
    "city": "roma",
    "name": "コロッセオ",
@@ -465,6 +483,21 @@
    "hours": "月〜土 10:30〜19:00頃（情報によって違う）。年末年始は要確認",
    "reservation": "不要",
    "notes": "Via Arenula 82 の店（地図上の名称は As Roma Fan Shop）。公式の直営店かは未確認"
+  },
+  {
+   "id": "navona",
+   "city": "roma",
+   "name": "ナヴォーナ広場",
+   "q": "Piazza Navona, Roma",
+   "lat": 41.89892,
+   "lon": 12.47311,
+   "tag": "観光",
+   "description": "古代の競技場の形が残る広場。ベルニーニの四大河の噴水がある",
+   "hours": "屋外・終日",
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/500px-Piazza_Navona_%28Rome%29_at_night.jpg",
+   "photoCredit": "NikonZ7II / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg"
   },
   {
    "id": "uffizi",
