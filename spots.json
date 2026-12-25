@@ -79,7 +79,10 @@
    "jojo": true,
    "want": true,
    "desc": "サンタ・ルチア港の小島にある要塞。ナポリ湾と街を見渡せる。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Castel_dell%27_Ovo.jpg/500px-Castel_dell%27_Ovo.jpg",
+   "photoCredit": "PaestumPaestum / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Castel_dell%27_Ovo.jpg"
   },
   {
    "id": "plebiscito",
@@ -89,7 +92,10 @@
    "lat": 40.8358,
    "lon": 14.2487,
    "desc": "王宮と教会に囲まれた市内最大の広場と、王家の宮殿。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/P.Plebiscito_Napoli.jpg/500px-P.Plebiscito_Napoli.jpg",
+   "photoCredit": "Baku / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:P.Plebiscito_Napoli.jpg"
   },
   {
    "id": "galleria",
@@ -99,7 +105,10 @@
    "lat": 40.8386,
    "lon": 14.249,
    "desc": "ガラス屋根のアーケードと、世界最古級の歌劇場が隣り合う。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Inside_of_Galleria_Umberto_I_-_Naples_2013-05-16_14-11-46_1_DxO.jpg/500px-Inside_of_Galleria_Umberto_I_-_Naples_2013-05-16_14-11-46_1_DxO.jpg",
+   "photoCredit": "Berthold Werner / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Inside_of_Galleria_Umberto_I_-_Naples_2013-05-16_14-11-46_1_DxO.jpg"
   },
   {
    "id": "castel-nuovo",
@@ -110,7 +119,10 @@
    "lon": 14.2523,
    "jojo": true,
    "desc": "5つの塔を持つ13世紀の城。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Municip.jpg/500px-Municip.jpg",
+   "photoCredit": "Little john at Italian Wikipedia / Public domain",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Municip.jpg"
   },
   {
    "id": "santelmo",
@@ -120,7 +132,10 @@
    "lat": 40.8434,
    "lon": 14.2393,
    "desc": "丘の上の城で、ナポリ全体を一望できる。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Castel_Sant_Elmo_Napoli_lato_ingresso.jpg/500px-Castel_Sant_Elmo_Napoli_lato_ingresso.jpg",
+   "photoCredit": "This Photo was taken by Wolfgang Moroder. Feel free to use m / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Castel_Sant_Elmo_Napoli_lato_ingresso.jpg"
   },
   {
    "id": "sansevero",
@@ -130,7 +145,10 @@
    "lat": 40.8486,
    "lon": 14.2559,
    "desc": "ヴェールド・キリストがある礼拝堂。時間指定の予約が必要。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cappellaentrance.jpg",
+   "photoCredit": "Hohenloh at English Wikipedia / Public domain",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Cappellaentrance.jpg"
   },
   {
    "id": "mann",
@@ -140,7 +158,10 @@
    "lat": 40.8535,
    "lon": 14.2505,
    "desc": "ポンペイ出土の遺物が見られる博物館。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Natmuseumnaples.jpg",
+   "photoCredit": "Jeffmatt at English Wikipedia / Public domain",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Natmuseumnaples.jpg"
   },
   {
    "id": "duomo-na",
@@ -150,7 +171,10 @@
    "lat": 40.8529,
    "lon": 14.2594,
    "desc": "守護聖人サン・ジェンナーロを祀る教会。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Naples_Cathedral_-_Duomo_di_Napoli%2C_Fa%C3%A7ade_%285315-Pan%29.jpg/500px-Naples_Cathedral_-_Duomo_di_Napoli%2C_Fa%C3%A7ade_%285315-Pan%29.jpg",
+   "photoCredit": "Marco Ober / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Naples_Cathedral_-_Duomo_di_Napoli,_Fa%C3%A7ade_(5315-Pan).jpg"
   },
   {
    "id": "sotterranea",
@@ -160,7 +184,10 @@
    "lat": 40.8512,
    "lon": 14.2558,
    "desc": "古代ギリシャ時代からの地下空洞を巡るツアー。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Napoli_Sotterranea_1.jpg/500px-Napoli_Sotterranea_1.jpg",
+   "photoCredit": "Photo2023 / CC BY 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Napoli_Sotterranea_1.jpg"
   },
   {
    "id": "napoli-centrale",
@@ -170,7 +197,10 @@
    "lat": 40.853,
    "lon": 14.272,
    "desc": "ローマ行き高速列車が発着する駅。",
-   "tag": "駅・空港"
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gare_ferroviaire_de_Naples-Centrale.jpg/500px-Gare_ferroviaire_de_Naples-Centrale.jpg",
+   "photoCredit": "Nasreddine Nas'h / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Gare_ferroviaire_de_Naples-Centrale.jpg"
   },
   {
    "id": "sorbillo",
@@ -191,7 +221,10 @@
    "lon": 14.2024,
    "jojo": true,
    "desc": "湾を見下ろす高台。ジョジョ聖地候補（場所未確認）。",
-   "tag": "観光"
+   "tag": "観光",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Villa_Elisa_Napoli.jpg/500px-Villa_Elisa_Napoli.jpg",
+   "photoCredit": "Baku / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Villa_Elisa_Napoli.jpg"
   },
   {
    "id": "colosseo",
@@ -207,7 +240,10 @@
    "scene": "ジョジョ第2部：コロッセオの下で柱の男が研究されていたシーン",
    "description": "約2000年前の円形闘技場。ローマ観光の象徴",
    "hours": "2026/10/25〜2027/2/28：8:30〜16:30（最終入場15:30）。12/25と1/1は休み",
-   "reservation": "要（オンライン予約が前提）"
+   "reservation": "要（オンライン予約が前提）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/500px-Colosseo_2020.jpg",
+   "photoCredit": "FeaturedPics / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
   },
   {
    "id": "diocleziano",
@@ -221,7 +257,10 @@
    "scene": "テルマエ・ロマエ：古代ローマの公衆浴場が舞台（具体的なシーンのモデルかは未確認）",
    "description": "古代ローマ最大級の浴場跡。テルミニ駅の目の前。一部は博物館",
    "hours": "要確認",
-   "reservation": "不明"
+   "reservation": "不明",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Baths_of_Diocletian-Antmoose1.jpg/500px-Baths_of_Diocletian-Antmoose1.jpg",
+   "photoCredit": "CC BY 2.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Baths_of_Diocletian-Antmoose1.jpg"
   },
   {
    "id": "caracalla",
@@ -235,7 +274,10 @@
    "scene": "テルマエ・ロマエ：古代ローマの公衆浴場が舞台（具体的なシーンのモデルかは未確認）",
    "description": "巨大な遺跡が残る大浴場。規模が体感できる",
    "hours": "火〜日 9:00〜16:30（最終入場15:30）。月曜休み。12/29〜1/1 のうち月曜は無い",
-   "reservation": "不要（チケットは museiitaliani.it でも買える）"
+   "reservation": "不要（チケットは museiitaliani.it でも買える）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Baths_of_Caracalla%2C_facing_Caldarium.jpg/500px-Baths_of_Caracalla%2C_facing_Caldarium.jpg",
+   "photoCredit": "Ethan Doyle White / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Baths_of_Caracalla,_facing_Caldarium.jpg"
   },
   {
    "id": "barberini",
@@ -297,7 +339,10 @@
    "tag": "観光",
    "description": "システィーナ礼拝堂のミケランジェロの天井画とラファエロの間",
    "hours": "月〜土（公式の休館日：日曜（月末の日曜を除く）、1/1、1/6、12/25、12/26）。時間は公式で確認。12/29〜12/31 は開館日",
-   "reservation": "要（公式サイトのみで購入。偽サイトに注意）"
+   "reservation": "要（公式サイトのみで購入。偽サイトに注意）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/VaticanMuseumStaircase.jpg/500px-VaticanMuseumStaircase.jpg",
+   "photoCredit": "Andreas Tille / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:VaticanMuseumStaircase.jpg"
   },
   {
    "id": "san-pietro",
@@ -309,7 +354,10 @@
    "tag": "観光",
    "description": "ミケランジェロ設計のドームが目印。カトリックの総本山",
    "hours": "要確認",
-   "reservation": "入場は不要（ドームは別）"
+   "reservation": "入場は不要（ドームは別）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/500px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+   "photoCredit": "Alvesgaspar / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
   },
   {
    "id": "trevi",
@@ -321,7 +369,10 @@
    "tag": "観光",
    "description": "ローマ最大のバロック様式の噴水",
    "hours": "屋外・終日",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Trevi_Fountain_-_Roma_cropped.jpg/500px-Trevi_Fountain_-_Roma_cropped.jpg",
+   "photoCredit": "NikonZ7II / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg"
   },
   {
    "id": "pantheon",
@@ -333,7 +384,10 @@
    "tag": "観光",
    "description": "古代ローマの神殿。天井中央の丸い穴から光が差し込む",
    "hours": "毎日 9:00〜19:00（入場18:30まで）。12/25と1/1は休み",
-   "reservation": "要確認（有料化の情報あり）"
+   "reservation": "要確認（有料化の情報あり）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/500px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+   "photoCredit": "NikonZ7II / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
   },
   {
    "id": "foro",
@@ -345,7 +399,10 @@
    "tag": "観光",
    "description": "古代ローマの政治・商業の中心だった遺跡",
    "hours": "冬は9:00開場、閉場はコロッセオと同じ（16:30）。12/25と1/1は休み",
-   "reservation": "要（コロッセオと同じオンライン予約）"
+   "reservation": "要（コロッセオと同じオンライン予約）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/500px-Foro_Romano_Musei_Capitolini_Roma.jpg",
+   "photoCredit": "This Photo was taken by Wolfgang Moroder. Feel free to use m / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"
   },
   {
    "id": "spagna",
@@ -357,7 +414,10 @@
    "tag": "観光",
    "description": "映画で有名な大階段。周辺はショッピング街",
    "hours": "屋外・終日",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Piazza_di_Spagna_%28Rome%29_0004.jpg/500px-Piazza_di_Spagna_%28Rome%29_0004.jpg",
+   "photoCredit": "Arnaud 25 / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg"
   },
   {
    "id": "trastevere",
@@ -369,7 +429,10 @@
    "tag": "観光",
    "description": "石畳の路地にトラットリアが並ぶ下町",
    "hours": "夜が中心",
-   "reservation": "不要（店は要予約のことが多い）"
+   "reservation": "不要（店は要予約のことが多い）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Maria_in_Trastevere_fountain.jpg/500px-Santa_Maria_in_Trastevere_fountain.jpg",
+   "photoCredit": "Jensens / Public domain",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg"
   },
   {
    "id": "as-roma-shop",
@@ -396,7 +459,10 @@
    "tag": "観光",
    "hours": "火〜日 8:15〜18:30（最終入場17:30）。月曜と12/25・1/1は休み",
    "reservation": "要（予約料4ユーロ。1/3 は無料だが予約不可で混む）",
-   "notes": "1/1 は休みなので、フィレンツェでは 1/2(土) か 1/3(日・無料)"
+   "notes": "1/1 は休みなので、フィレンツェでは 1/2(土) か 1/3(日・無料)",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Florence%2C_Italy_-_panoramio_%28125%29.jpg/500px-Florence%2C_Italy_-_panoramio_%28125%29.jpg",
+   "photoCredit": "Arek N. / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Florence,_Italy_-_panoramio_(125).jpg"
   },
   {
    "id": "accademia",
@@ -408,7 +474,10 @@
    "desc": "ミケランジェロのダビデ像がある。",
    "tag": "観光",
    "hours": "火〜日 8:15〜18:50（最終入場18:20）。月曜と12/25・1/1は休み",
-   "reservation": "推奨（時間指定。1/3 の無料日は予約不可）"
+   "reservation": "推奨（時間指定。1/3 の無料日は予約不可）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%27David%27_by_Michelangelo_Fir_JBU004.jpg/500px-%27David%27_by_Michelangelo_Fir_JBU004.jpg",
+   "photoCredit": "Jörg Bittner Unna / CC BY 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg"
   },
   {
    "id": "signoria",
@@ -422,7 +491,10 @@
    "scene": "ワンピース：ローグタウン、ロジャーの処刑台がある広場のモデルとされる（根拠は弱め）",
    "description": "ヴェッキオ宮殿の前の広場。屋外に彫刻が並ぶ",
    "hours": "屋外・終日",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Piazza_Signoria_-_Firenze.jpg/500px-Piazza_Signoria_-_Firenze.jpg",
+   "photoCredit": "Zolli / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Piazza_Signoria_-_Firenze.jpg"
   },
   {
    "id": "duomo-fi",
@@ -436,7 +508,10 @@
    "scene": "ワンピース：ローグタウンの街並み（ドームと鐘楼）のモデルとされる（同上）",
    "description": "ブルネレスキの巨大な赤いドームが街のシンボル",
    "hours": "要確認（ドームに登るなら予約制）",
-   "reservation": "登るなら要（内部の見学は要確認）"
+   "reservation": "登るなら要（内部の見学は要確認）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg/500px-Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+   "photoCredit": "Gary Campbell-Hall / CC BY 2.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
   },
   {
    "id": "michelangelo",
@@ -448,7 +523,10 @@
    "tag": "観光",
    "description": "高台から街全体とドゥオモを見渡せる。夕景がきれい",
    "hours": "屋外・終日",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Panorama_of_Florence_from_Piazzale_Michelangelo.jpg/500px-Panorama_of_Florence_from_Piazzale_Michelangelo.jpg",
+   "photoCredit": "Wikibusters / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Florence_from_Piazzale_Michelangelo.jpg"
   },
   {
    "id": "vecchio",
@@ -460,7 +538,10 @@
    "tag": "観光",
    "description": "橋の上に宝飾店が並ぶ中世の橋",
    "hours": "屋外・終日（宝飾店は日中。1/1は休みが多い）",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ponte_Vecchio_from_Ponte_alle_Grazie.jpg/500px-Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+   "photoCredit": "Ingo Mehling / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg"
   },
   {
    "id": "mercato-fi",
@@ -472,7 +553,10 @@
    "tag": "ごはん",
    "description": "食材と食堂が集まる屋内市場",
    "hours": "要確認",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mercato_centrale_di_san_lorenzo_01.jpg/500px-Mercato_centrale_di_san_lorenzo_01.jpg",
+   "photoCredit": "Sailko / CC BY 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_01.jpg"
   },
   {
    "id": "pisa-torre",
@@ -484,7 +568,10 @@
    "tag": "観光",
    "description": "傾いた塔と大聖堂が並ぶ広場。フィレンツェから電車で日帰り",
    "hours": "要確認",
-   "reservation": "塔に登るなら要（時間指定）"
+   "reservation": "塔に登るなら要（時間指定）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/500px-Italy_-_Pisa_-_Leaning_Tower.jpg",
+   "photoCredit": "Arne Müseler / CC BY-SA 3.0 de",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
   },
   {
    "id": "san-marco",
@@ -497,7 +584,10 @@
    "desc": "ヴェネツィアの中心の広場。",
    "tag": "観光",
    "hours": "広場は終日。鐘楼は要確認",
-   "reservation": "広場は不要"
+   "reservation": "広場は不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg/500px-Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg",
+   "photoCredit": "Matthias Süßen / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg"
   },
   {
    "id": "san-giorgio",
@@ -512,7 +602,10 @@
    "want": true,
    "scene": "ジョジョ5部：ブチャラティ・チームが、トリッシュを届けた後にボスと初めて対決するシーン",
    "hours": "冬は8:30〜18:00頃（古い情報。要確認）。ミサ中は見学不可",
-   "reservation": "不要（鐘楼は現地で購入。現金のみの情報あり）"
+   "reservation": "不要（鐘楼は現地で購入。現金のみの情報あり）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg/500px-Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg",
+   "photoCredit": "Didier Descouens / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_(Venice).jpg"
   },
   {
    "id": "liberta",
@@ -527,7 +620,10 @@
    "want": true,
    "scene": "ジョジョ5部（具体的なシーンは未確認）",
    "hours": "終日（自動車道。歩いて渡るのは不向き）",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Venise_Aero_Pont_de_la_Libert%C3%A9.jpg/500px-Venise_Aero_Pont_de_la_Libert%C3%A9.jpg",
+   "photoCredit": "Didier Descouens / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Venise_Aero_Pont_de_la_Libert%C3%A9.jpg"
   },
   {
    "id": "penzo",
@@ -538,7 +634,10 @@
    "lon": 12.364,
    "desc": "1/5 18:30キックオフ予定の観戦候補。",
    "tag": "観光",
-   "match": true
+   "match": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Stadio_Pierluigi_Penzo.jpg/500px-Stadio_Pierluigi_Penzo.jpg",
+   "photoCredit": "kallerna / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Stadio_Pierluigi_Penzo.jpg"
   },
   {
    "id": "santa-lucia",
@@ -553,7 +652,10 @@
    "scene": "ジョジョ5部：ミスタとギアッチョ（ホワイト・アルバム）の戦いのシーン。ジョルノが駅前の運河に車で突っ込む",
    "description": "本土から来る列車の終点。駅を出るとすぐ大運河",
    "hours": "屋外は終日。駅は早朝〜深夜",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Stazione_di_Venezia_Santa_Lucia_-_panoramio_-_Mister_No_%281%29.jpg/500px-Stazione_di_Venezia_Santa_Lucia_-_panoramio_-_Mister_No_%281%29.jpg",
+   "photoCredit": "Mister No / CC BY 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Stazione_di_Venezia_Santa_Lucia_-_panoramio_-_Mister_No_(1).jpg"
   },
   {
    "id": "giovanni-paolo",
@@ -568,7 +670,10 @@
    "scene": "ジョジョ：岸辺露伴が告解室を取材し、田宮が懺悔するシーン",
    "description": "ドミニコ会のゴシック様式の大聖堂。歴代の元首（ドージェ）が多く葬られている",
    "hours": "要確認",
-   "reservation": "不明（教会は礼拝中の見学不可のことが多い）"
+   "reservation": "不明（教会は礼拝中の見学不可のことが多い）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Exterior_of_Santi_Giovanni_e_Paolo_%28Venice%29.jpg/500px-Exterior_of_Santi_Giovanni_e_Paolo_%28Venice%29.jpg",
+   "photoCredit": "Didier Descouens / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Santi_Giovanni_e_Paolo_(Venice).jpg"
   },
   {
    "id": "rialto",
@@ -582,7 +687,10 @@
    "scene": "ワンピース：ウォーターセブンの商店街と大きな橋のモデル（作者公認）",
    "description": "大運河にかかる石造りの橋。橋の上に店が並ぶ",
    "hours": "屋外・終日（橋の上の店は日中）",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rialto_2025_4.jpg/500px-Rialto_2025_4.jpg",
+   "photoCredit": "kallerna / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg"
   },
   {
    "id": "ducale",
@@ -594,7 +702,10 @@
    "tag": "観光",
    "description": "元首の宮殿。ため息橋でつながる牢獄も見られる",
    "hours": "11/1〜3/31：9:00〜18:00（最終入場17:00）。12/25と1/1は休み。例年、年末年始の金・土は夜21:00まで延長",
-   "reservation": "推奨（オンライン予約）"
+   "reservation": "推奨（オンライン予約）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg/500px-%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg",
+   "photoCredit": "Didier Descouens / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg"
   },
   {
    "id": "burano",
@@ -606,7 +717,10 @@
    "tag": "観光",
    "description": "カラフルな家が並ぶ島。レースで有名",
    "hours": "島は終日。博物館などは要確認",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Burano_Venice_17.jpg/500px-Burano_Venice_17.jpg",
+   "photoCredit": "kallerna / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg"
   },
   {
    "id": "murano",
@@ -618,7 +732,10 @@
    "tag": "観光",
    "description": "ヴェネツィアン・グラスの島。工房が見学できる",
    "hours": "工房は日中。要確認",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Murano_sunset.JPG/500px-Murano_sunset.JPG",
+   "photoCredit": "Wittylama / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Murano_sunset.JPG"
   },
   {
    "id": "gewiss",
@@ -629,7 +746,10 @@
    "lon": 9.6808,
    "desc": "1/6 18:00キックオフ予定の観戦候補。",
    "tag": "観光",
-   "match": true
+   "match": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_outside_of_the_Gewiss_Stadium_in_2020.jpg/500px-The_outside_of_the_Gewiss_Stadium_in_2020.jpg",
+   "photoCredit": "Vincenzo.togni / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:The_outside_of_the_Gewiss_Stadium_in_2020.jpg"
   },
   {
    "id": "milano-centrale",
@@ -639,7 +759,10 @@
    "lat": 45.4861,
    "lon": 9.2045,
    "desc": "ベルガモやマルペンサ空港への列車が出る駅。",
-   "tag": "駅・空港"
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Milan_CentralStation_016_4294.jpg/500px-Milan_CentralStation_016_4294.jpg",
+   "photoCredit": "Ludvig14 / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Milan_CentralStation_016_4294.jpg"
   },
   {
    "id": "malpensa",
@@ -649,7 +772,10 @@
    "lat": 45.6301,
    "lon": 8.7255,
    "desc": "帰国便の出発空港（便は検討中）。",
-   "tag": "駅・空港"
+   "tag": "駅・空港",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Milan_malpensa_terminal_airport.jpg/500px-Milan_malpensa_terminal_airport.jpg",
+   "photoCredit": "Arne Müseler / CC BY-SA 3.0 de",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Milan_malpensa_terminal_airport.jpg"
   },
   {
    "id": "cenacolo",
@@ -662,7 +788,10 @@
    "want": true,
    "description": "レオナルド・ダ・ヴィンチの壁画。入場は時間指定の少人数制",
    "hours": "火〜日 8:15〜19:00（最終入場18:45）。1/7(木)は開館日",
-   "reservation": "要（空き未確認。1/7のみ）"
+   "reservation": "要（空き未確認。1/7のみ）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/500px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+   "photoCredit": "Leonardo da Vinci / Public domain",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
   },
   {
    "id": "duomo-mi",
@@ -674,7 +803,10 @@
    "tag": "観光",
    "description": "ゴシック建築の大聖堂。屋上で尖塔の間を歩ける",
    "hours": "屋上は9:00〜19:00頃（最終入場18:10頃）。冬の時間は要確認",
-   "reservation": "推奨（オンライン）"
+   "reservation": "推奨（オンライン）",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/500px-Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+   "photoCredit": "Jiuguang Wang / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg"
   },
   {
    "id": "galleria-mi",
@@ -686,7 +818,10 @@
    "tag": "観光",
    "description": "ガラス屋根のアーケード。大聖堂のすぐ隣",
    "hours": "通路は終日",
-   "reservation": "不要"
+   "reservation": "不要",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Galleria_Milano_%28179532365%29.jpeg/500px-Galleria_Milano_%28179532365%29.jpeg",
+   "photoCredit": "Marco Pagani / CC BY 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Galleria_Milano_(179532365).jpeg"
   },
   {
    "id": "san-siro",
@@ -698,7 +833,10 @@
    "tag": "観光",
    "description": "ミランとインテルの本拠地。ツアーでピッチ脇と博物館を回れる",
    "hours": "要確認（試合日は不可の可能性）",
-   "reservation": "要確認"
+   "reservation": "要確認",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Stadio_Meazza_2021_3.jpg/500px-Stadio_Meazza_2021_3.jpg",
+   "photoCredit": "Prelvini / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg"
   }
  ],
  "tags": [

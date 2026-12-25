@@ -36,6 +36,7 @@ npm run dev
 | `spots[].reservation` | 予約。先頭が 要／推奨／不要／不可／不明 なら色付きの札になる |
 | `spots[].reservationUrl` `officialUrl` | 予約サイト・公式サイトのリンク（http/https のみ） |
 | `spots[].notes` | メモ（注意点） |
+| `spots[].photo` `photoCredit` `photoPage` | 写真の URL、撮影者とライセンス、元ページ。写真は Wikimedia Commons から（一覧には URL の `/500px-` を `/120px-` に変えた小さい版を使う） |
 
 詳細パネルは、上の項目のうち空でないものだけを順に表示します。項目を増やすときは `src/main.js` の `DETAIL_FIELDS` に1行足します。値がわからないときは空にせず「要確認」と入れてください。
 

@@ -285,8 +285,39 @@ const linkTo = (href, text) => {
 };
 const RESERVATION = { 要: 'need', 推奨: 'rec', 不要: 'none', 不可: 'ng', 不明: 'ng' };
 
+// 一覧に出す小さい写真（Wikimedia は 120px 版の URL を使える）。読み込めないときは消す
+const thumbOf = (s) => {
+  const url = safeUrl(s.photo ?? '');
+  if (!url) return null;
+  const img = el('img', 'thumb');
+  img.loading = 'lazy';
+  img.alt = '';
+  img.addEventListener('error', () => img.remove());
+  img.src = url.replace('/500px-', '/120px-');
+  return img;
+};
+
+// 詳細パネルの写真と、撮影者・ライセンス
+function photoOf(s) {
+  const url = safeUrl(s.photo ?? '');
+  if (!url) return null;
+  const figure = el('figure', 'photo');
+  const img = el('img');
+  img.alt = s.name;
+  img.addEventListener('error', () => figure.remove());
+  img.src = url;
+  const caption = el('figcaption');
+  const page = safeUrl(s.photoPage ?? '');
+  const credit = `写真：${s.photoCredit || '出典'}`;
+  caption.append(page ? linkTo(page, credit) : credit);
+  figure.append(img, caption);
+  return figure;
+}
+
 function renderFields(s) {
   const nodes = [];
+  const photo = photoOf(s);
+  if (photo) nodes.push(photo);
   for (const field of DETAIL_FIELDS) {
     if (field.kind === 'people') {
       const who = wantersOf(s);
@@ -361,6 +392,8 @@ function renderList() {
       const dot = el('span', 'dot');
       styleDot(dot, s);
       button.append(dot, text);
+      const thumb = thumbOf(s);
+      if (thumb) button.append(thumb);
       button.addEventListener('click', () => select(s, { zoom: true }));
       const li = el('li');
       li.append(button);
@@ -575,6 +608,8 @@ function renderWantList() {
         text.append(line);
       }
       button.append(dot, text);
+      const thumb = thumbOf(s);
+      if (thumb) button.append(thumb);
       button.addEventListener('click', () => select(s, { zoom: true }));
       const li = el('li');
       li.append(button);
