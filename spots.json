@@ -249,6 +249,22 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440863097).jpg"
   },
   {
+   "id": "spaccanapoli",
+   "city": "napoli",
+   "name": "スパッカナポリ",
+   "q": "Via San Biagio dei Librai, Napoli",
+   "lat": 40.84912,
+   "lon": 14.25744,
+   "tag": "観光",
+   "description": "旧市街をまっすぐ貫く通り。店や教会が並ぶ下町歩きの中心",
+   "hours": "屋外・終日（店は日中）",
+   "reservation": "不要",
+   "notes": "長い通りなので、ピンは中ほどのサン・ビアージョ・デイ・リブライ通りに置いた",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Naples_spaccanapoli.JPG/500px-Naples_spaccanapoli.JPG",
+   "photoCredit": "Velvet / CC BY-SA 3.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Naples_spaccanapoli.JPG"
+  },
+  {
    "id": "colosseo",
    "city": "roma",
    "name": "コロッセオ",
@@ -500,6 +516,47 @@
    "photoPage": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg"
   },
   {
+   "id": "alfredo-scrofa",
+   "city": "roma",
+   "name": "アルフレード・アッラ・スクローファ",
+   "q": "Alfredo alla Scrofa, Via della Scrofa 104, Roma",
+   "lat": 41.90227,
+   "lon": 12.47481,
+   "tag": "ごはん",
+   "description": "フェットチーネ・アルフレードで有名な老舗（Alfredo alla Scrofa）",
+   "hours": "毎日 12:30〜15:30、18:30〜23:00。年末年始は要確認",
+   "reservation": "推奨（公式サイトか電話 +39 06 68806163）",
+   "reservationUrl": "https://alfredoallascrofa.com/#prenota",
+   "officialUrl": "https://alfredoallascrofa.com/",
+   "notes": "12/31の夜は年越しの特別メニューの案内あり。行くなら予約する"
+  },
+  {
+   "id": "pinsitaly-trevi",
+   "city": "roma",
+   "name": "ピンシタリー・トレヴィ",
+   "q": "Pinsitaly Trevi, Via della Panetteria 12, Roma",
+   "lat": 41.90176,
+   "lon": 12.48443,
+   "tag": "ごはん",
+   "description": "トレヴィの泉の近くにある、ローマ風ピザ「ピンサ」の店（Pinsitaly Trevi）",
+   "hours": "月〜木 10:30〜22:30、金〜日 10:30〜23:00。年末年始は要確認",
+   "reservation": "不明",
+   "officialUrl": "https://www.pinsitalytrevi.it/"
+  },
+  {
+   "id": "giolitti",
+   "city": "roma",
+   "name": "ジョリッティ",
+   "q": "Giolitti, Via degli Uffici del Vicario 40, Roma",
+   "lat": 41.90106,
+   "lon": 12.47725,
+   "tag": "ごはん",
+   "description": "パンテオンの近くにある老舗のジェラート店（Giolitti）",
+   "hours": "毎日 7:30〜24:00頃（情報によって違う）。年末年始は要確認",
+   "reservation": "不要",
+   "officialUrl": "https://www.giolitti.it/"
+  },
+  {
    "id": "uffizi",
    "city": "firenze",
    "name": "ウフィツィ美術館",
@@ -613,6 +670,22 @@
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mercato_centrale_di_san_lorenzo_01.jpg/500px-Mercato_centrale_di_san_lorenzo_01.jpg",
    "photoCredit": "Sailko / CC BY 3.0",
    "photoPage": "https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_01.jpg"
+  },
+  {
+   "id": "giotto",
+   "city": "firenze",
+   "name": "ジョットの鐘楼",
+   "q": "Campanile di Giotto, Firenze",
+   "lat": 43.77284,
+   "lon": 11.2557,
+   "tag": "観光",
+   "description": "ドゥオモの隣に立つ高さ約85mの鐘楼。階段で上まで登れる",
+   "hours": "毎日 8:15〜18:45。12/25と1/1は休み（要確認）",
+   "reservation": "要（時間指定。Giotto Pass。ドームに登る Brunelleschi Pass にも含まれる）",
+   "reservationUrl": "https://tickets.duomo.firenze.it/it/",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/CampanileGiotto-01.jpg/500px-CampanileGiotto-01.jpg",
+   "photoCredit": "Thermos / CC BY-SA 2.5",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg"
   },
   {
    "id": "pisa-torre",

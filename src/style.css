@@ -385,3 +385,6 @@ body[data-tab='schedule'] .chips, body[data-tab='schedule'] .fabs, body[data-tab
 .hotel-links .link { padding: 4px 0; }
 /* 詳細や一覧を開いている間は、上の絞り込みと重なるので隠す */
 body:has(#sheet:not([hidden])) .fabs { display: none; }
+
+.want-share { display: block; margin: 10px 16px 4px; }
+.want-share:disabled { opacity: 0.5; }

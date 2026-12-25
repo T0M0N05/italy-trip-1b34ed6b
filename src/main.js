@@ -586,8 +586,35 @@ $('me-select').addEventListener('change', (event) => {
   }
   location.reload(); // 「行きたい」の初期値や青いピンが人ごとに変わるので、読み込み直す
 });
+// この端末の持ち主の「行きたい」を文章にして送る（端末の保存はほかの人から見えないため）
+const myWants = () => spots.filter(isWant);
+const myName = () => people.find((p) => p.id === myId)?.name ?? '';
+function wantText() {
+  const wanted = myWants();
+  const now = new Date();
+  const lines = [...cities, { id: null, name: 'その他' }]
+    .map((city) => [city.name, wanted.filter((s) => (city.id ? s.city === city.id : !cityById.has(s.city))).map((s) => s.name)])
+    .filter(([, names]) => names.length)
+    .map(([city, names]) => `${city}：${names.join('、')}`);
+  return [`【イタリア旅行マップ】${myName()}の行きたい場所 ${wanted.length}件（${now.getMonth() + 1}/${now.getDate()}時点の全部）`, ...lines].join('\n');
+}
+$('want-share').addEventListener('click', async () => {
+  const text = wantText();
+  try {
+    if (navigator.share) {
+      await navigator.share({ text });
+      return;
+    }
+    await navigator.clipboard.writeText(text);
+    toast('コピーしました。チャットに貼り付けてください');
+  } catch (error) {
+    if (error.name !== 'AbortError') prompt('この文をコピーして送ってください', text); // 共有をやめたときは何もしない
+  }
+});
 function renderWantList() {
   renderPeople();
+  $('want-share').textContent = `${myName()}の行きたい場所を送る（${myWants().length}件）`;
+  $('want-share').disabled = !myWants().length;
   const wanted = personFilter === 'all' ? wantSpots() : spots.filter((s) => wantersOf(s).some((p) => p.id === personFilter));
   const who = people.find((p) => p.id === personFilter);
   $('want-title').textContent = `${who ? `${who.name}が` : ''}行きたい場所 ${wanted.length}件`;
