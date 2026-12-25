@@ -372,3 +372,16 @@ body[data-tab='schedule'] .chips, body[data-tab='schedule'] .fabs, body[data-tab
 .photo figcaption .link { font-weight: 400; color: var(--sub); }
 .item .text { flex: 1; }
 .thumb { flex: none; width: 64px; height: 64px; object-fit: cover; background: #f1f3f4; border-radius: 8px; }
+
+/* ホテル */
+.hotel-pin { display: grid; place-items: center; font-size: 18px; background: #fff; border: 2px solid #1a73e8; border-radius: 50%; box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); }
+.hotels { width: min(420px, calc(100vw - 32px)); max-height: 80dvh; overflow-y: auto; border: 0; border-radius: 16px; padding: 18px; color: inherit; }
+.hotels::backdrop { background: rgb(0 0 0 / 0.4); }
+.hotels h2 { margin: 0; font-size: 18px; }
+.hotel-row { padding: 12px 0; border-top: 1px solid #e8eaed; }
+.hotel-row label { display: block; font-size: 14px; font-weight: 700; }
+.hotel-row input { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px; font-family: inherit; font-size: 16px; font-weight: 400; border: 1px solid #dadce0; border-radius: 8px; }
+.hotel-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; font-size: 13px; }
+.hotel-links .link { padding: 4px 0; }
+/* 詳細や一覧を開いている間は、上の絞り込みと重なるので隠す */
+body:has(#sheet:not([hidden])) .fabs { display: none; }

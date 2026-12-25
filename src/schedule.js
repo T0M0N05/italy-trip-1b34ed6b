@@ -21,7 +21,7 @@ function groupLegs(legs = []) {
   return moves;
 }
 
-export function createSchedule({ map, data, places, operators = [], spots, cities, padding, onHeight, onRoute, onSpot }) {
+export function createSchedule({ map, data, places, operators = [], spots, cities, hotelRoute = () => null, padding, onHeight, onRoute, onSpot }) {
   const panel = document.getElementById('schedule');
   const list = document.getElementById('days');
   const days = data.days ?? [];
@@ -174,7 +174,8 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
     const head = el('button', 'day-head');
     head.type = 'button';
     head.append(el('strong', null, day.label ?? day.date), el('span', 'stay', day.stay ? `泊：${day.stay}` : ''));
-    card.append(head, el('p', 'plan', day.plan ?? ''));
+    const hotel = el('div'); // ホテルを登録すると、開いたときに経路のリンクが入る
+    card.append(head, el('p', 'plan', day.plan ?? ''), hotel);
     const moves = groupLegs(day.legs);
     moves.forEach((move, i) => {
       const block = el('div', 'move');
@@ -194,7 +195,7 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
     });
     card.addEventListener('click', () => select(day, card));
     list.append(card);
-    return { day, card };
+    return { day, card, hotel };
   });
   document.getElementById('schedule-note').textContent = (data.note ?? '').split('status:')[0]; // status の説明は画面では不要
 
@@ -220,6 +221,10 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
     open() {
       panel.hidden = false;
       resize();
+      cards.forEach(({ day, hotel }) => {
+        const href = hotelRoute(day.stay);
+        hotel.replaceChildren(...(href ? [linkLine(anchor(href, '🏨 ホテルへの経路'))] : []));
+      });
       const target = current ? cards.find((c) => c.day === current) : initial();
       if (!target) return;
       select(target.day, target.card);

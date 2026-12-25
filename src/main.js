@@ -165,10 +165,11 @@ function refreshPin(s) {
   marker.setZIndexOffset(s === selected ? 1000 : 0);
 }
 
+const hotelLayer = L.layerGroup();
 let routeShown = false; // 日程のルートを出している間は、ピンと旅程の線を隠す
 function syncLayers() {
   if (routeShown) {
-    [cityLayer, spotLayer, baseLines].forEach((layer) => map.removeLayer(layer));
+    [cityLayer, spotLayer, baseLines, hotelLayer].forEach((layer) => map.removeLayer(layer));
     return;
   }
   if (!map.hasLayer(baseLines)) map.addLayer(baseLines);
@@ -176,6 +177,8 @@ function syncLayers() {
   const [show, hide] = near ? [spotLayer, cityLayer] : [cityLayer, spotLayer];
   if (map.hasLayer(hide)) map.removeLayer(hide);
   if (!map.hasLayer(show)) map.addLayer(show);
+  if (near) map.addLayer(hotelLayer);
+  else map.removeLayer(hotelLayer);
 }
 
 // ---- 都市チップ ----
@@ -436,7 +439,15 @@ $('want').addEventListener('click', () => {
   renderDetail();
 });
 $('close').addEventListener('click', closeSheet);
-map.on('click', () => {
+map.on('click', (event) => {
+  if (placingHotel) {
+    const city = placingHotel;
+    placingHotel = null;
+    $('toast').hidden = true;
+    saveHotel(city, { lat: event.latlng.lat, lon: event.latlng.lng, exact: false });
+    openHotels();
+    return;
+  }
   if (mode !== 'closed') closeSheet();
 });
 
@@ -531,6 +542,10 @@ const schedule = createSchedule({
   operators: operatorData.operators ?? [],
   spots,
   cities,
+  hotelRoute: (stay) => {
+    const city = cities.find((c) => stay?.startsWith(c.name));
+    return city ? hotelRoute(city) : null;
+  },
   padding: () => ({ paddingTopLeft: [40, topHeight() + 40], paddingBottomRight: [40, bottomHeight() + 40] }),
   onHeight: sheetHeight,
   onSpot: (s) => select(s, { zoom: true }),
@@ -642,13 +657,121 @@ function showTab(name) {
 TABS.forEach((tab) => $(`tab-${tab}`).addEventListener('click', () => showTab(tab)));
 updateWantCount();
 
+// ---- ホテル（公開しないよう、この端末の localStorage だけに保存する） ----
+const HOTEL_KEY = 'italy-map:hotels';
+let hotels = {}; // 都市の id → { name, lat, lon, exact }。exact は現在地から登録した正確な位置
+try {
+  hotels = JSON.parse(localStorage.getItem(HOTEL_KEY)) || {};
+} catch {
+  hotels = {};
+}
+let placingHotel = null; // 地図を押して位置を決めている都市
+
+function saveHotel(city, change) {
+  const next = { ...hotels[city.id], ...change };
+  if (next.name || hasPos(next)) hotels[city.id] = next;
+  else delete hotels[city.id];
+  try {
+    localStorage.setItem(HOTEL_KEY, JSON.stringify(hotels));
+  } catch {
+    toast('この端末ではホテルを保存できません');
+  }
+  drawHotels();
+}
+// 行き先は、現在地で登録した位置 → 名前と住所 → 地図で押した位置 の順に使う
+function hotelRoute(city) {
+  const h = hotels[city.id];
+  if (!h) return null;
+  const to = h.name && !(h.exact && hasPos(h)) ? `${h.name} ${city.name}` : `${h.lat},${h.lon}`;
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(to)}`;
+}
+function drawHotels() {
+  hotelLayer.clearLayers();
+  cities.forEach((city) => {
+    const h = hotels[city.id];
+    if (!h || !hasPos(h)) return;
+    const icon = L.divIcon({ className: 'hotel-pin', html: '🏨', iconSize: [32, 32] });
+    L.marker([h.lat, h.lon], { icon, title: h.name || 'ホテル', zIndexOffset: 500 }).on('click', openHotels).addTo(hotelLayer);
+  });
+}
+function hotelRow(city) {
+  const h = hotels[city.id] ?? {};
+  const row = el('section', 'hotel-row');
+  const label = el('label', null, city.name);
+  const input = el('input');
+  input.type = 'text';
+  input.placeholder = 'ホテル名と住所';
+  input.autocomplete = 'off';
+  input.value = h.name ?? '';
+  label.append(input);
+  const links = el('div', 'hotel-links');
+  const button = (text, run) => {
+    const node = el('button', 'link', text);
+    node.type = 'button';
+    node.addEventListener('click', run);
+    return node;
+  };
+  const renderLinks = () => {
+    const route = hotelRoute(city);
+    links.replaceChildren(
+      ...(route ? [linkTo(route, '経路')] : []),
+      button(hasPos(hotels[city.id] ?? {}) ? '地図の位置を直す' : '地図で位置を決める', () => {
+        $('hotels').close();
+        goCity(city);
+        placingHotel = city;
+        toast(`${city.name}のホテルの位置を、地図で押してください`, 60000);
+      }),
+      button('今いる場所を登録', () => {
+        if (!navigator.geolocation || !window.isSecureContext) return alert('現在地は HTTPS で開いたときに使えます');
+        navigator.geolocation.getCurrentPosition(
+          ({ coords }) => {
+            saveHotel(city, { lat: coords.latitude, lon: coords.longitude, exact: true });
+            renderLinks();
+          },
+          () => alert('現在地を取得できませんでした'),
+          { enableHighAccuracy: true, timeout: 10000 },
+        );
+      }),
+      ...(route
+        ? [
+            button('消す', () => {
+              if (!confirm(`${city.name}のホテルを消しますか？`)) return;
+              saveHotel(city, { name: '', lat: null, lon: null, exact: false });
+              input.value = '';
+              renderLinks();
+            }),
+          ]
+        : []),
+    );
+  };
+  input.addEventListener('input', () => {
+    const had = Boolean(hotelRoute(city));
+    saveHotel(city, { name: input.value.trim() });
+    const route = hotelRoute(city);
+    if (had !== Boolean(route)) renderLinks();
+    else if (route) links.querySelector('a').href = route;
+  });
+  renderLinks();
+  row.append(label, links);
+  return row;
+}
+function openHotels() {
+  placingHotel = null;
+  $('toast').hidden = true;
+  $('hotel-rows').replaceChildren(...stops.map(hotelRow));
+  if (!$('hotels').open) $('hotels').showModal();
+}
+$('hotel-open').addEventListener('click', openHotels);
+$('hotels-close').addEventListener('click', () => $('hotels').close());
+drawHotels();
+
 // ---- 現在地・全体表示 ----
 let toastTimer;
-function toast(message) {
+function toast(message, ms = 3500) {
   $('toast').textContent = message;
   $('toast').hidden = false;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => ($('toast').hidden = true), 3500);
+  toastTimer = setTimeout(() => ($('toast').hidden = true), ms);
 }
 
 const here = L.layerGroup().addTo(map);

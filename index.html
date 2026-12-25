@@ -33,6 +33,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z" /></svg>
         <span>全体表示</span>
       </button>
+      <button type="button" id="hotel-open" class="fab" aria-label="ホテル">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9a4 4 0 0 0-4-4z" /></svg>
+        <span>ホテル</span>
+      </button>
     </div>
 
     <section id="schedule" class="schedule" aria-label="日程" hidden>
@@ -62,6 +66,13 @@
         日程
       </button>
     </nav>
+
+    <dialog id="hotels" class="hotels" aria-labelledby="hotels-title">
+      <h2 id="hotels-title">ホテル</h2>
+      <p class="meta">このスマホの中だけに保存します。公開サイトには載らず、家族のスマホにも出ません。</p>
+      <div id="hotel-rows"></div>
+      <button type="button" id="hotels-close" class="btn primary">閉じる</button>
+    </dialog>
 
     <div id="toast" class="toast" role="status" hidden></div>
 
