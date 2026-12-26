@@ -189,7 +189,9 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
         const route = `https://www.google.com/maps/dir/?api=1&origin=${a.join(',')}&destination=${b.join(',')}&travelmode=transit`;
         block.append(linkLine(anchor(route, '経路（Googleマップ）')));
       }
-      const unknown = [move.from, move.to].filter((name) => !locate(name));
+      // 飛行機は地図の外の空港に行くので、位置がなくてよい
+      const flight = move.options.every((o) => o.mode === 'flight');
+      const unknown = flight ? [] : [move.from, move.to].filter((name) => !locate(name));
       if (unknown.length) block.append(el('p', 'missing', `地図に位置がありません：${unknown.join('、')}`));
       card.append(block);
     });

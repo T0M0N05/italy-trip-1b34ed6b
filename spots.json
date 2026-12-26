@@ -65,7 +65,7 @@
    "name": "ミラノ",
    "lat": 45.4642,
    "lon": 9.19,
-   "dates": "1/6・1/7泊、帰国便は検討中"
+   "dates": "1/6・1/7泊、1/8 14:25発で帰国"
   }
  ],
  "spots": [
@@ -1074,7 +1074,7 @@
    "q": "Aeroporto di Milano Malpensa",
    "lat": 45.6301,
    "lon": 8.7255,
-   "desc": "帰国便の出発空港（便は検討中）。",
+   "desc": "1/8 14:25発の帰国便が出る空港（ターミナル1）。",
    "tag": "駅・空港",
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Milan_malpensa_terminal_airport.jpg/500px-Milan_malpensa_terminal_airport.jpg",
    "photoCredit": "Arne Müseler / CC BY-SA 3.0 de",

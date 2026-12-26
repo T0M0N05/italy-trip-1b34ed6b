@@ -1,6 +1,8 @@
 {
   "note": "日程の列車・バスの予約や時刻確認のリンク。match が schedule.json の train に含まれていれば、その区間にリンクが付く。個別に変えたいときは、schedule.json の区間に url を書く（そちらが優先）。",
   "operators": [
+    { "match": "JL", "label": "JAL で運航状況を確認", "url": "https://www.jal.co.jp/" },
+    { "match": "IB0", "label": "イベリア航空で運航状況を確認", "url": "https://www.iberia.com/" },
     { "match": "Frecciarossa", "label": "Trenitalia で予約・時刻確認", "url": "https://www.trenitalia.com/" },
     { "match": "Italo", "label": "Italo で予約・時刻確認", "url": "https://www.italotreno.com/" },
     { "match": "Trenord", "label": "Trenord で時刻確認（予約不要）", "url": "https://www.trenord.it/" },
