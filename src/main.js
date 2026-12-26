@@ -75,7 +75,9 @@ const styleDot = (dot, s) => {
 };
 const activeTags = new Set(); // 空ならすべて表示
 let onlyWant = false; // 「行きたい」だけ表示
-const isShown = (s) => (!onlyWant || isWant(s)) && (activeTags.size === 0 || activeTags.has(s.tag));
+const JOJO_TAG = 'ジョジョ聖地'; // 種類が観光や駅でも、jojo が付いていればこの絞り込みに出す
+const isShown = (s) =>
+  (!onlyWant || isWant(s)) && (activeTags.size === 0 || activeTags.has(s.tag) || (s.jojo && activeTags.has(JOJO_TAG)));
 
 // ---- 地図 ----
 const map = L.map('map', { zoomControl: false, attributionControl: false, zoomSnap: 0.25 });
@@ -370,7 +372,7 @@ function renderFields(s) {
 function renderDetail() {
   const s = selected;
   $('name').textContent = s.name;
-  const meta = [cityById.get(s.city)?.name, s.tag, s.jojo && '★ ジョジョ聖地', s.match && '⚽ 試合会場'].filter(Boolean).join('・');
+  const meta = [cityById.get(s.city)?.name, s.tag !== JOJO_TAG && s.tag, s.jojo && '★ ジョジョ聖地', s.match && '⚽ 試合会場'].filter(Boolean).join('・');
   $('meta').replaceChildren(meta, ...(isWant(s) ? [' ', el('span', 'want-chip', '行きたい')] : []));
   renderFields(s);
   $('route').href = routeUrl(s);

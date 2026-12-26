@@ -27,7 +27,7 @@ npm run dev
 | `spots[]` | `id` `city` `name` `q`（Googleマップの検索語） `lat` `lon` `desc` |
 | `spots[].tag` | `tags[].id` のどれか。ピンの色と絞り込みに使います（「行きたい」のピンは青が優先） |
 | `spots[].want` | `true` で最初から「行きたい」（青いピン） |
-| `spots[].jojo` | `true` でジョジョ聖地の ★ 印 |
+| `spots[].jojo` | `true` でジョジョ聖地の ★ 印。`tag` が観光などでも「ジョジョ聖地」の絞り込みに出ます |
 | `spots[].match` | `true` で試合会場の ⚽ 印 |
 | `tags[]` | `id`（表示名）と `color` |
 | `spots[].scene` | 漫画の聖地のシーン（色の帯で表示。ジョジョなら紫、それ以外は橙） |
