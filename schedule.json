@@ -49,8 +49,93 @@
    "date": "2026-12-28",
    "label": "12/28(月)",
    "stay": "ナポリ②",
-   "plan": "ナポリ観光（ポンペイ日帰りも候補）",
-   "legs": []
+   "plan": "ポンペイ遺跡とナポリ市内観光（時刻はイタリア時間）",
+   "legs": [],
+   "items": [
+    {
+     "time": "9:00〜11:30",
+     "name": "ポンペイ遺跡",
+     "spots": [
+      "pompei"
+     ],
+     "status": "booked",
+     "note": "9:00の券、大人2＋子ども2"
+    },
+    {
+     "time": "11:40ごろ",
+     "name": "電車：Pompei Scavi駅 → Napoli Garibaldi駅",
+     "spots": [
+      "pompei-scavi",
+      "napoli-garibaldi"
+     ]
+    },
+    {
+     "time": "12:50",
+     "name": "マラドーナの壁画",
+     "spots": [
+      "maradona-mural"
+     ],
+     "status": "fixed",
+     "note": "Via Emanuele de Deo 46"
+    },
+    {
+     "time": "13:20",
+     "name": "🍴軽いお昼（食べ歩き）"
+    },
+    {
+     "time": "13:50",
+     "name": "アウグステオ駅（フニコラーレ）",
+     "spots": [
+      "jojo-augusteo"
+     ],
+     "status": "fixed"
+    },
+    {
+     "time": "14:00",
+     "name": "サン・カルロ劇場（外観）＋ガッレリア・ウンベルト1世",
+     "spots": [
+      "galleria"
+     ],
+     "status": "fixed"
+    },
+    {
+     "time": "14:15",
+     "name": "プレビシート広場",
+     "spots": [
+      "plebiscito"
+     ],
+     "status": "optional"
+    },
+    {
+     "time": "14:30",
+     "name": "ヌオーヴォ城",
+     "spots": [
+      "castel-nuovo"
+     ],
+     "status": "fixed"
+    },
+    {
+     "time": "17:00ごろ",
+     "name": "🍴Pizzeria Vincenzo Capuano",
+     "spots": [
+      "vincenzo-capuano"
+     ],
+     "status": "fixed",
+     "note": "Piazza Vittoria 8"
+    },
+    {
+     "time": "",
+     "name": "サンテルモ城",
+     "spots": [
+      "santelmo",
+      "jojo-augusteo",
+      "fuga"
+     ],
+     "status": "undecided",
+     "note": "行く場合はアウグステオ駅から中央ケーブルカーでFuga駅、徒歩10〜15分"
+    }
+   ],
+   "memo": "卵城の外観は訪問済み。ポジリポは今日は行かない。"
   },
   {
    "date": "2026-12-29",

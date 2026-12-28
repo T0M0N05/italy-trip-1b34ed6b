@@ -3,6 +3,9 @@ import L from 'leaflet';
 
 const MODE = { train: '🚆', bus: '🚌', flight: '✈️', ship: '🚢', walk: '🚶' };
 
+// 時刻つきの予定（days[].items）の札
+const ITEM_STATUS = { booked: '予約済み', fixed: '確定', optional: '時間がなければ省く', undecided: '未定' };
+
 const el = (tag, className, text) => {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -87,10 +90,33 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
     return bounds;
   }
 
+  // 時刻つきの予定のうち、地図に位置があるもの（移動は着く側）。番号は一覧と地図で共通
+  const spotById = (id) => spots.find((s) => s.id === id);
+  const stopsOf = (day) =>
+    (day.items ?? [])
+      .filter((item) => item.status !== 'undecided')
+      .map((item) => ({ item, spot: spotById(item.spots?.at(-1)) }))
+      .filter(({ spot }) => spot);
+
+  // 予定の場所を番号で出す。遠出先（ポンペイなど）に合わせると街の中が読めないので、泊まる街の近くに合わせる
+  function drawStops(day) {
+    route.clearLayers();
+    const stops = stopsOf(day).map(({ spot }) => [spot.lat, spot.lon]);
+    if (!stops.length) return null;
+    L.polyline(stops, { color: '#1a73e8', weight: 3, opacity: 0.6, dashArray: '6 7', interactive: false }).addTo(route);
+    stops.forEach((point, i) => {
+      const icon = L.divIcon({ className: 'step', html: String(i + 1), iconSize: [22, 22] });
+      L.marker(point, { icon, interactive: false }).addTo(route);
+    });
+    const city = cities.find((c) => day.stay?.startsWith(c.name));
+    const near = city ? stops.filter((p) => map.distance(p, [city.lat, city.lon]) < 8000) : [];
+    return L.latLngBounds(near.length ? near : stops);
+  }
+
   // 選んだ日を地図に反映する。移動がない日は、泊まる街を表示する
   function showOnMap() {
     if (!current) return;
-    const bounds = drawRoute(current);
+    const bounds = current.items?.length ? drawStops(current) : drawRoute(current);
     onRoute(Boolean(bounds));
     if (bounds) {
       route.addTo(map);
@@ -159,14 +185,37 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
   // 場所がスポットにあれば、押すと詳細パネルを開く
   function endpoint(name) {
     const spot = spotFor(name);
-    if (!spot) return name;
-    const button = el('button', 'link', name);
+    return spot ? spotButton(spot, name) : name;
+  }
+  function spotButton(spot, text) {
+    const button = el('button', 'link', text);
     button.type = 'button';
     button.addEventListener('click', (event) => {
       event.stopPropagation();
       onSpot(spot);
     });
     return button;
+  }
+
+  // 時刻つきの予定の1行。名前を押すと詳細パネルを開く
+  function itemRow(item, number) {
+    const row = el('li', `item ${item.status ?? ''}`);
+    const body = el('div', 'item-body');
+    const title = el('div', 'item-name');
+    if (number) title.append(el('span', 'num', String(number)));
+    const linked = (item.spots ?? []).map(spotById).filter(Boolean);
+    if (linked.length === 1) title.append(spotButton(linked[0], item.name));
+    else title.append(item.name);
+    if (ITEM_STATUS[item.status]) title.append(el('span', 'badge', ITEM_STATUS[item.status]));
+    body.append(title);
+    if (item.note) body.append(el('p', null, item.note));
+    if (linked.length > 1) {
+      const p = el('p', 'leg-link');
+      linked.forEach((spot, i) => p.append(i ? '　' : '', spotButton(spot, `📍${spot.name}`)));
+      body.append(p);
+    }
+    row.append(el('span', 'time', item.time ?? ''), body);
+    return row;
   }
 
   const cards = days.map((day) => {
@@ -176,6 +225,13 @@ export function createSchedule({ map, data, places, operators = [], spots, citie
     head.append(el('strong', null, day.label ?? day.date), el('span', 'stay', day.stay ? `泊：${day.stay}` : ''));
     const hotel = el('div'); // ホテルを登録すると、開いたときに経路のリンクが入る
     card.append(head, el('p', 'plan', day.plan ?? ''), hotel);
+    if (day.items?.length) {
+      const items = el('ul', 'items');
+      const numbered = stopsOf(day).map(({ item }) => item);
+      items.append(...day.items.map((item) => itemRow(item, numbered.indexOf(item) + 1)));
+      card.append(items);
+    }
+    if (day.memo) card.append(el('p', 'day-memo', day.memo));
     const moves = groupLegs(day.legs);
     moves.forEach((move, i) => {
       const block = el('div', 'move');

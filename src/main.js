@@ -75,6 +75,7 @@ const styleDot = (dot, s) => {
 };
 const activeTags = new Set(); // 空ならすべて表示
 let onlyWant = false; // 「行きたい」だけ表示
+const nameOf = (s) => (s.tag === 'ごはん' ? `🍴${s.name}` : s.name); // ごはんの店は名前の横に🍴
 const JOJO_TAG = 'ジョジョ聖地'; // 種類が観光や駅でも、jojo が付いていればこの絞り込みに出す
 const isShown = (s) =>
   (!onlyWant || isWant(s)) && (activeTags.size === 0 || activeTags.has(s.tag) || (s.jojo && activeTags.has(JOJO_TAG)));
@@ -152,7 +153,7 @@ function pinIcon(s) {
   });
 }
 const markers = new Map(
-  spots.map((s) => [s, L.marker([s.lat, s.lon], { icon: pinIcon(s), title: s.name, alt: s.name, riseOnHover: true }).on('click', () => select(s))]),
+  spots.map((s) => [s, L.marker([s.lat, s.lon], { icon: pinIcon(s), title: nameOf(s), alt: nameOf(s), riseOnHover: true }).on('click', () => select(s))]),
 );
 const spotLayer = L.layerGroup();
 function applyFilter() {
@@ -371,7 +372,7 @@ function renderFields(s) {
 
 function renderDetail() {
   const s = selected;
-  $('name').textContent = s.name;
+  $('name').textContent = nameOf(s);
   const meta = [cityById.get(s.city)?.name, s.tag !== JOJO_TAG && s.tag, s.jojo && '★ ジョジョ聖地', s.match && '⚽ 試合会場'].filter(Boolean).join('・');
   $('meta').replaceChildren(meta, ...(isWant(s) ? [' ', el('span', 'want-chip', '行きたい')] : []));
   renderFields(s);
@@ -393,7 +394,7 @@ function renderList() {
       button.type = 'button';
       const text = el('span', 'text');
       const marks = marksOf(s).map(([, symbol]) => symbol).join('');
-      text.append(el('strong', null, marks ? `${s.name} ${marks}` : s.name), el('small', null, descOf(s)));
+      text.append(el('strong', null, marks ? `${nameOf(s)} ${marks}` : nameOf(s)), el('small', null, descOf(s)));
       const dot = el('span', 'dot');
       styleDot(dot, s);
       button.append(dot, text);
@@ -635,7 +636,7 @@ function renderWantList() {
       styleDot(dot, s);
       const text = el('span', 'text');
       const marks = marksOf(s).map(([, symbol]) => symbol).join('');
-      text.append(el('strong', null, marks ? `${s.name} ${marks}` : s.name));
+      text.append(el('strong', null, marks ? `${nameOf(s)} ${marks}` : nameOf(s)));
       const head = s.reservation?.match(/^(不要|不可|不明|推奨|要)/)?.[1];
       const sub = el('small');
       if (head) sub.append(el('span', `badge ${RESERVATION[head]}`, `予約${head}`), ' ');

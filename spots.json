@@ -413,6 +413,59 @@
    "notes": "ポンペイ遺跡の入場券が必要"
   },
   {
+   "id": "pompei-scavi",
+   "city": "napoli",
+   "name": "ポンペイ・スカヴィ駅",
+   "q": "Pompei Scavi Villa dei Misteri",
+   "lat": 40.74894,
+   "lon": 14.48083,
+   "tag": "駅・空港",
+   "description": "ポンペイ遺跡のマリーナ門のすぐ近くの駅（ヴェスヴィオ周遊鉄道）"
+  },
+  {
+   "id": "napoli-garibaldi",
+   "city": "napoli",
+   "name": "ナポリ・ガリバルディ駅",
+   "q": "Napoli Garibaldi Circumvesuviana",
+   "lat": 40.85104,
+   "lon": 14.27328,
+   "tag": "駅・空港",
+   "description": "ポンペイからの電車が着く駅。ナポリ中央駅とつながっている"
+  },
+  {
+   "id": "maradona-mural",
+   "city": "napoli",
+   "name": "マラドーナの壁画",
+   "q": "Via Emanuele de Deo 46, Napoli",
+   "lat": 40.8414,
+   "lon": 14.24525,
+   "tag": "観光",
+   "description": "スペイン人地区にある、サッカー選手マラドーナの大きな壁画",
+   "hours": "屋外の壁画"
+  },
+  {
+   "id": "vincenzo-capuano",
+   "city": "napoli",
+   "name": "ヴィンチェンツォ・カプアーノ（ピザ）",
+   "q": "Pizzeria Vincenzo Capuano, Piazza Vittoria 8, Napoli",
+   "lat": 40.83215,
+   "lon": 14.24181,
+   "tag": "ごはん",
+   "description": "ヴィットーリア広場にあるピザの店（Pizzeria Vincenzo Capuano）",
+   "hours": "平日 12:00〜24:00という情報がある（公式は未確認）",
+   "notes": "電話 +39 081 1875 4037"
+  },
+  {
+   "id": "fuga",
+   "city": "napoli",
+   "name": "フーガ駅（フニコラーレ）",
+   "q": "Funicolare Centrale Piazza Fuga, Napoli",
+   "lat": 40.84249,
+   "lon": 14.2337,
+   "tag": "駅・空港",
+   "description": "中央ケーブルカーの上の駅。サンテルモ城まで徒歩10〜15分"
+  },
+  {
    "id": "colosseo",
    "city": "roma",
    "name": "コロッセオ",

@@ -51,7 +51,7 @@ npm run dev
 
 ## 日程
 
-`schedule.json` の `days[]`（`date` `label` `stay` `plan` `legs[]`）を表示します。`legs[]` は `from` `to` `dep` `arr` `train` `mode` `note` `status`（`candidate` = 候補 / `booked` = 予約済み）です。
+`schedule.json` の `days[]`（`date` `label` `stay` `plan` `legs[]`）を表示します。時刻つきの予定は `items[]`（`time` `name` `note` `spots`〈`spots.json` の `id`。移動は出発と到着の2つ〉 `status`〈`booked` = 予約済み / `fixed` = 確定 / `optional` = 時間がなければ省く / `undecided` = 未定〉）に書き、補足は `memo` に書きます。`legs[]` は `from` `to` `dep` `arr` `train` `mode` `note` `status`（`candidate` = 候補 / `booked` = 予約済み）です。
 
 列車・バスの区間には、予約や時刻確認のリンクが付きます。事業者ごとのリンクは `operators.json`（`match` が `train` に含まれる区間に付く）、区間だけ変えたいときは区間に `url` を書きます。どの移動にも「経路（Googleマップ）」のリンクが付きます。
 
