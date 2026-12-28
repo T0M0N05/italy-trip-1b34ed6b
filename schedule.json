@@ -153,6 +153,24 @@
      "train": "Frecciarossa 9638",
      "note": "1時間8分"
     }
+   ],
+   "items": [
+    {
+     "time": "15:00",
+     "name": "コロッセオ",
+     "spots": [
+      "colosseo"
+     ],
+     "status": "fixed"
+    },
+    {
+     "time": "19:00",
+     "name": "🍴ダ・エンツォ",
+     "spots": [
+      "da-enzo"
+     ],
+     "status": "fixed"
+    }
    ]
   },
   {
