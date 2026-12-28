@@ -160,7 +160,18 @@
    "label": "12/30(水)",
    "stay": "ローマ②",
    "plan": "ローマ観光",
-   "legs": []
+   "legs": [],
+   "items": [
+    {
+     "time": "16:00",
+     "name": "サンタンジェロ橋と城（写真）",
+     "spots": [
+      "jojo-ponte-sant-angelo",
+      "jojo-castel-sant-angelo"
+     ],
+     "status": "fixed"
+    }
+   ]
   },
   {
    "date": "2026-12-31",
