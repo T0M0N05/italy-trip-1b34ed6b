@@ -785,7 +785,7 @@
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sant%27Angelo_bridge%2C_dusk%2C_Rome%2C_Italy.jpg/500px-Sant%27Angelo_bridge%2C_dusk%2C_Rome%2C_Italy.jpg",
    "photoCredit": "Jebulon / CC0",
    "photoPage": "https://commons.wikimedia.org/wiki/File:Sant%27Angelo_bridge%2C_dusk%2C_Rome%2C_Italy.jpg",
-   "notes": "12/30の16:00に写真"
+   "notes": "ジョジョ5部の最終決戦、ゴールド・E・レクイエム覚醒の場所。12/30の16:00に写真"
   },
   {
    "id": "jojo-castel-sant-angelo",
@@ -798,9 +798,13 @@
    "jojo": true,
    "scene": "第5部の聖地。サンタンジェロ橋の先に建つ城",
    "description": "テヴェレ川沿いの円形の城。もとはハドリアヌス帝の霊廟",
-   "hours": "要確認",
+   "hours": "火〜日 9:00〜19:30（最終入場18:30）。月曜と12/25・1/1は休み",
    "reservation": "要確認",
-   "notes": "写真を印刷済み。12/30の16:00に写真"
+   "notes": "写真を印刷済み。12/30の16:00に写真",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Roma_-_Castel_Sant%27Angelo_-_202209222015.jpg/500px-Roma_-_Castel_Sant%27Angelo_-_202209222015.jpg",
+   "photoCredit": "RIphoto / CC BY-SA 4.0",
+   "photoPage": "https://commons.wikimedia.org/wiki/File:Roma_-_Castel_Sant%27Angelo_-_202209222015.jpg",
+   "officialUrl": "http://castelsantangelo.beniculturali.it/"
   },
   {
    "id": "jojo-villa-borghese",
